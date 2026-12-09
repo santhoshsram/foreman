@@ -39,7 +39,7 @@ script, which rebuilds the cache.
 
 ## Status
 
-0.1.0: every v0 skill and agent is built, not yet run end to end.
+0.2.0: every v0 skill and agent is built, not yet run end to end.
 
 - Skills: setup, new-track, shape, critique, implement, prove, ship, status,
   review, revert, catch-up.
